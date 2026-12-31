@@ -49,6 +49,37 @@ Stories and ideas from Eastern wisdom — short videos for children and families
 
 Mehr jeden Tag auf [Instagram @whoaplus](https://www.instagram.com/whoaplus/) und [YouTube Shorts](https://www.youtube.com/@xiangzhu-t4g).
 
+## 📚 DKT 系列 · Amazon KDP Bücher · 书籍目录
+
+Alle Bücher von **Onkel Chan** auf einen Blick — Bilderbücher für Kinder ab 4 Jahren, Geschichten aus dem Osten und ein Reisebuch. Erhältlich als Kindle E-Book und/oder Taschenbuch auf Amazon, soweit unten angegeben.
+
+Onkel Chan 的全部书籍目录：儿童绘本、东方智慧故事和旅行书。已上架的在 Amazon 有 Kindle 电子书和/或纸质书，见每本标注。
+
+### Die zwei Wächter des Computers · 电脑的两卫士
+
+Don Quijote und Sancho bewachen einen Computer — spannend erzählt, ganz ohne Bildschirm. Erstes Computerwissen für Kinder ab 4 Jahren, zum Vorlesen und Mitraten.
+
+堂吉诃德和桑丘守护一台电脑——给4岁以上孩子的第一套电脑知识绘本，适合亲子共读。
+
+- **Band 1: Die zwei Wächter des Computers** — Der Virus „Dornenblume“ greift den Computer an, und die zwei Wächter stellen sich ihm entgegen. Kindle E-Book und Taschenbuch erhältlich. [Amazon Kindle](https://www.amazon.de/dp/B0HY1PLHCX)
+- **Band 2: Der WLAN-Dieb** — Jemand stiehlt das WLAN! Die zwei Wächter verfolgen den Dieb durch den Computer. Kindle E-Book erhältlich, mit Kindle Unlimited kostenlos lesbar. [Amazon Kindle](https://www.amazon.de/dp/B0HY6GJK41)
+- **Band 3: Der seltsame Besucher** — Ein seltsamer Besucher taucht im Computer auf. Freund oder Gefahr? Taschenbuch erhältlich, Kindle E-Book zur Vorbestellung. [Amazon Taschenbuch](https://www.amazon.de/dp/B0HY7K8HDZ) · [Amazon Kindle](https://www.amazon.de/dp/B0HY6ZZS2M)
+- **Band 4: Die Ameisenarmee und die große Flut** — Brotkrümel und Saft locken eine Ameisenarmee an die Tastatur — und dann kommt die große Flut! Erscheint bald. 蚂蚁大军加上洪水滔天，即将出版。
+- **Band 5: Der Akku ist leer!** — In Vorbereitung. 正在制作中。
+
+### Weisheit aus dem Osten · 来自东方的智慧（书）
+
+Die Geschichten aus der Video-Serie auch als Buch zum Vorlesen.
+
+视频系列的故事也有书，可以亲子共读。
+
+- **Cao Chong wiegt den Elefanten: Weisheit aus dem Osten** — Wie wiegt man einen Elefanten, wenn keine Waage groß genug ist? Kindle E-Book, Vorbestellung geplant ab 4. Januar 2027. 《曹冲称象》电子书即将上架。
+- **Sima Guang und der Wassertopf** — Ein Kind fällt in den Wassertopf, alle laufen weg — nur Sima Guang bleibt und hat eine Idee. Das Buch erscheint bald. 《司马光砸缸》书即将出版。
+
+### Reise · 旅行
+
+- **Von Berlin nach Istanbul mit dem Auto** — Etwa 2.180 km über Prag, Budapest, Belgrad und Sofia: Route, Maut, Grenzen und Budget für die große Autofahrt. Erscheint bald als E-Book. 《柏林到伊斯坦布尔自驾》电子书即将出版。
+
 ---
 
 © Whoaplus · For educational purposes only, not medical advice.
