@@ -80,6 +80,39 @@ Die Geschichten aus der Video-Serie auch als Buch zum Vorlesen.
 
 - **Von Berlin nach Istanbul mit dem Auto** — Etwa 2.180 km über Prag, Budapest, Belgrad und Sofia: Route, Maut, Grenzen und Budget für die große Autofahrt. Erscheint bald als E-Book. 《柏林到伊斯坦布尔自驾》电子书即将出版。
 
+## ✨ Tageshoroskop · 每日运势
+
+Jeden Morgen um 6:50 Uhr: Westliches Tageshoroskop trifft chinesischen Huang Li (黄历) — günstig/ungünstig, Glücksfarbe, Glückszahl und ein kleiner Tipp für den Tag. German voice, English subtitles. Nur zur Unterhaltung.
+
+每天早上6:50：西方星座运势对中国黄历，宜忌、幸运色、幸运数字和今日小行动。仅供娱乐。
+
+- **29.12.2026** [Instagram](https://www.instagram.com/reel/DhgrTiyJR8_/) · [YouTube](https://youtube.com/shorts/PWa9YQSX_O0)
+- **30.12.2026 Waage** [Instagram](https://www.instagram.com/reel/DhkGWDYJPnI/) · [YouTube](https://youtube.com/shorts/ptMqPPTOY5k)
+- **31.12.2026 Waage – Silvester-Glück** [Instagram](https://www.instagram.com/reel/DhmtWntp6oo/) · [YouTube](https://www.youtube.com/shorts/CyzoWJHO284)
+
+## 🛍️ Unsere Produkte · 自己产品
+
+- **Persönlicher Jahresbericht 2027** — Dein persönliches Horoskop-Jahr: westliche Astrologie × chinesisches Tierkreiszeichen. In Vorbereitung, erscheint bald. 个人2027运势报告，制作中。
+- **Akupressur-Handbuch** — 30 wichtige Punkte mit Bildern und Anleitung zum Selberdrücken. In Vorbereitung, erscheint bald. 穴位手册，制作中。
+- **Die zwei Wächter des Computers – English Edition** — The picture-book series in English. In Vorbereitung. 绘本英语版，制作中。
+
+## 🔗 Empfehlungen · 联盟推荐 (Anzeige)
+
+Produkte, die wir in unseren Videos zeigen. Anzeige: Als Amazon-Partner verdienen wir an qualifizierten Verkäufen.
+
+视频中推荐的产品。广告声明：作为Amazon联盟，我们从合格销售中获得佣金。
+
+- **Bio Spirulina** [Amazon](https://link.amazon/B0ckKrjR7)
+- **Gewichtsdecke** [Amazon](https://link.amazon/B0djMqxLX)
+- **Akupressurmatte** [Amazon](https://link.amazon/A01husBkk)
+- **Augenmassagegerät** [Amazon](https://link.amazon/B06rhCWWZ)
+
+## 💕 Whoa+
+
+Eine Idee für mehr Freundlichkeit: Geburtstagskarten und ein offenes Ohr für kleine Sorgen — „Die ganze Welt hört zu, verschiedene Menschen ermutigen dich.“ Projekt zurzeit pausiert.
+
+一个让世界更友善的想法：生日惊奇卡和倾听一点抱怨——“全世界都在倾听，不同的人都在鼓励。”项目目前暂停。
+
 ---
 
 © Whoaplus · For educational purposes only, not medical advice.
